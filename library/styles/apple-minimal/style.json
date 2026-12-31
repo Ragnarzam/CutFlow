@@ -1,0 +1,14 @@
+{
+  "palette": "library/palettes/apple-minimal.json",
+  "typography": {
+    "heading": "Helvetica Neue",
+    "body": "Arial",
+    "headingWeight": 600
+  },
+  "motion": {
+    "transition": "fade-up",
+    "durationMs": 460,
+    "easing": "ease-out"
+  },
+  "layout": "Один объект по центру, короткий заголовок, широкие поля"
+}

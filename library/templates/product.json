@@ -1,0 +1,21 @@
+{
+  "style": "apple-minimal",
+  "captionStyle": "classic",
+  "width": 1080,
+  "height": 1080,
+  "scenes": [
+    {
+      "title": "Новая форма",
+      "label": "КОЛЛЕКЦИЯ   /   01",
+      "frames": 75,
+      "transition": "zoom",
+      "sfx": "click"
+    },
+    {
+      "title": "В деталях",
+      "label": "КОЛЛЕКЦИЯ   /   02",
+      "frames": 90,
+      "transition": "fade"
+    }
+  ]
+}

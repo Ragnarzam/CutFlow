@@ -1,0 +1,14 @@
+{
+  "palette": "library/palettes/cinematic.json",
+  "typography": {
+    "heading": "Georgia",
+    "body": "Arial",
+    "headingWeight": 400
+  },
+  "motion": {
+    "transition": "crossfade",
+    "durationMs": 850,
+    "easing": "ease-in-out"
+  },
+  "layout": "Широкие планы, подписи в нижней трети, медленное приближение"
+}

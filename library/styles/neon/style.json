@@ -1,0 +1,14 @@
+{
+  "palette": "library/palettes/neon.json",
+  "typography": {
+    "heading": "Arial",
+    "body": "Arial",
+    "headingWeight": 900
+  },
+  "motion": {
+    "transition": "snap-zoom",
+    "durationMs": 180,
+    "easing": "ease-out"
+  },
+  "layout": "Крупные цифры, контрастные контуры, акценты в ритм"
+}

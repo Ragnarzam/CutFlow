@@ -1,0 +1,71 @@
+{
+  "name": "cutflow",
+  "version": "1.0.0",
+  "description": "CutFlow local video studio",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ragnarzam/CutFlow.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@ffprobe-installer/ffprobe": "^2.1.2",
+    "@remotion/captions": "^4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/media": "^4.0.551",
+    "ffmpeg-static": "^5.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.551",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "hyperframes": "0.10.59",
+    "prettier": "3.8.1",
+    "tsx": "^4.23.16",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "hf": "node tools/hyperframes.cjs",
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "check": "npm run lint && npm run compositions",
+    "compositions": "remotion compositions",
+    "render:demo": "remotion render CutFlowDemo out/demo.mp4 --props=projects/_template/06-timeline/demo-props.json",
+    "probe": "node --import tsx tools/probe-media.ts",
+    "analyze:reference": "node --import tsx tools/analyze-reference.ts",
+    "new:project": "node --import tsx tools/new-project.ts",
+    "setup:python": "bash tools/setup-python.sh",
+    "cf": "node tools/cutflow.mjs",
+    "doctor": "node tools/cutflow.mjs doctor",
+    "list": "node tools/cutflow.mjs list",
+    "status": "node tools/cutflow.mjs status",
+    "import": "node tools/cutflow.mjs import",
+    "preview": "node tools/cutflow.mjs preview",
+    "captions": "node tools/cutflow.mjs captions",
+    "audio": "node tools/cutflow.mjs audio",
+    "versions": "node tools/cutflow.mjs versions",
+    "archive": "node tools/cutflow.mjs archive",
+    "export": "node tools/cutflow.mjs export",
+    "template": "node tools/cutflow.mjs template",
+    "restore": "node tools/cutflow.mjs restore",
+    "test:studio": "node --test tools/studio.test.mjs",
+    "pauses": "node tools/cutflow.mjs pauses",
+    "references": "node tools/cutflow.mjs references",
+    "style:save": "node tools/cutflow.mjs style:save",
+    "style:apply": "node tools/cutflow.mjs style:apply",
+    "guide": "node tools/cutflow.mjs guide",
+    "snapshot": "node tools/cutflow.mjs snapshot"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

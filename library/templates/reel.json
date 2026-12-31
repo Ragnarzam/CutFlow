@@ -1,0 +1,29 @@
+{
+  "style": "neon",
+  "captionStyle": "punch",
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "title": "В движении",
+      "label": "01   /   СТАРТ",
+      "frames": 60,
+      "transition": "zoom",
+      "sfx": "impact"
+    },
+    {
+      "title": "Лови момент",
+      "label": "02   /   РИТМ",
+      "frames": 75,
+      "transition": "slide",
+      "sfx": "air"
+    },
+    {
+      "title": "Ещё один кадр",
+      "label": "03   /   ФИНАЛ",
+      "frames": 60,
+      "transition": "fade",
+      "sfx": "click"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "cutflow-ffmpeg": {
+      "command": "node",
+      "args": ["/absolute/path/to/CutFlow/mcp/ffmpeg-mcp/dist/index.js"],
+      "cwd": "/absolute/path/to/CutFlow",
+      "env": {
+        "FFMPEG_PATH": "/absolute/path/to/ffmpeg",
+        "FFPROBE_PATH": "/absolute/path/to/ffprobe",
+        "FFMPEG_MCP_WORKDIR": "/absolute/path/to/CutFlow"
+      }
+    }
+  }
+}

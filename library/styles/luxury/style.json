@@ -1,0 +1,14 @@
+{
+  "palette": "library/palettes/luxury.json",
+  "typography": {
+    "heading": "Georgia",
+    "body": "Arial",
+    "headingWeight": 400
+  },
+  "motion": {
+    "transition": "mask-reveal",
+    "durationMs": 720,
+    "easing": "ease-in-out"
+  },
+  "layout": "Асимметричная сетка, крупные детали, акцент на фактуре"
+}

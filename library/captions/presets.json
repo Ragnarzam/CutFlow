@@ -1,0 +1,9 @@
+{
+  "classic": {
+    "color": "white",
+    "background": "rgba(0,0,0,.78)",
+    "fontWeight": 600
+  },
+  "punch": { "color": "#ffe365", "background": "#101010", "fontWeight": 900 },
+  "paper": { "color": "#16212a", "background": "#fff8ec", "fontWeight": 700 }
+}

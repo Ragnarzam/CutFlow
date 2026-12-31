@@ -1,0 +1,14 @@
+{
+  "palette": "library/palettes/editorial.json",
+  "typography": {
+    "heading": "Georgia",
+    "body": "Arial",
+    "headingWeight": 700
+  },
+  "motion": {
+    "transition": "slide-left",
+    "durationMs": 320,
+    "easing": "ease-out"
+  },
+  "layout": "Модульная сетка, крупные заголовки, нумерация глав"
+}

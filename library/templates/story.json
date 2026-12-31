@@ -1,0 +1,21 @@
+{
+  "style": "editorial",
+  "captionStyle": "paper",
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "title": "Начало пути",
+      "label": "ГЛАВА   /   01",
+      "frames": 90,
+      "transition": "fade"
+    },
+    {
+      "title": "Встречи",
+      "label": "ГЛАВА   /   02",
+      "frames": 90,
+      "transition": "slide",
+      "sfx": "air"
+    }
+  ]
+}

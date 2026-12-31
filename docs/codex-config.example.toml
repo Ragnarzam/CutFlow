@@ -1,0 +1,12 @@
+# Project-scoped MCP configuration for CutFlow.
+# Codex reads this file when CutFlow is the trusted workspace.
+
+[mcp_servers.cutflow-ffmpeg]
+command = "node"
+args = ["/absolute/path/to/CutFlow/mcp/ffmpeg-mcp/dist/index.js"]
+cwd = "/absolute/path/to/CutFlow"
+
+[mcp_servers.cutflow-ffmpeg.env]
+FFMPEG_PATH = "/absolute/path/to/ffmpeg"
+FFPROBE_PATH = "/absolute/path/to/ffprobe"
+FFMPEG_MCP_WORKDIR = "/absolute/path/to/CutFlow"
