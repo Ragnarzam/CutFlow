@@ -34,6 +34,7 @@ npm run doctor
 Do not commit personal project media or credentials. The example templates contain no user footage.
 
 - [Workflow](docs/workflow.md)
+- [AI video production playbook](docs/ai-video-playbook.md): reference packs, colour-coded previs, shot contracts and acceptance gates.
 - [Studio commands (Russian)](docs/studio.md)
 - [MCP configuration](docs/mcp.md)
 - [Getting started (Russian)](START-HERE.md)
