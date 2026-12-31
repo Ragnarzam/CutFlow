@@ -1,5 +1,7 @@
 # CutFlow workflow
 
+For new AI-generated shots, follow the [AI video production playbook](ai-video-playbook.md) before generation. For editing existing footage, use the relevant steps below.
+
 [Команды, шаблоны, архивы и версии](studio.md)
 
 CutFlow keeps the source media immutable and stores every derived artifact beside the project brief.
